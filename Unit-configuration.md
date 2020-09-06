@@ -18,6 +18,6 @@ The following constituent units are included.
 + PMU (Process/thread Management Unit)
 + ~~VOU (Vector Operation Unit)~~
 + IPU (Interrupt Processing Unit)
-+ CEU (Communication unit with external unit)
++ CUP (Collaboration Unit with Peripheral equipment)
 + C1U (Cache of 1st Unit)
 + And so on
