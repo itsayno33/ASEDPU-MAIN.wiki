@@ -25,6 +25,7 @@ The process ID is guaranteed to be unique within the system.
 
 Therefore, the process ID is used to associate the virtual address space with the physical address space.
 
+*[Click here for details.][MMU Convert details]*
 
 ### About L1 cache ###
 
@@ -32,3 +33,8 @@ Currently under consideration.
 I plan to write it soon.
 
 ---
+
+
+[MMU Convert details]: https://github.com/itsayno33/ASEDPU-MAIN/wiki/Details-of-address-translation-by-MMU  "Link of the MMU Convert details"
+
+
