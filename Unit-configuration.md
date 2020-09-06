@@ -19,7 +19,7 @@ The following constituent units are included.
 + ~~VOU (Vector Operation Unit)~~
 + IPU (Interrupt Processing Unit)
 + CUP (Collaboration Unit with Peripheral equipment)
-+ C1U (Cache of 1st Unit)
++ L1U (1st Cache Unit)
 + And so on
 
 
