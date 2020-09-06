@@ -19,4 +19,5 @@ The following constituent units are included.
 + ~~VOU (Vector Operation Unit)~~
 + IPU (Interrupt Processing Unit)
 + CEU (Communication unit with external unit)
++ C1U (Cache of 1st Unit)
 + And so on
