@@ -18,7 +18,7 @@ The physical address is calculated by the following:
 
 1. Get the pointer of physical **memory** page map from physical **segment** page map that obtained from the process ID.
 2. Get the physical base address from physical **memory** page map that obtained from the physical **segment** page map.
-3. Get the offset part from virtual address.
+3. Add the offset part from virtual address.
 
 ---
 
