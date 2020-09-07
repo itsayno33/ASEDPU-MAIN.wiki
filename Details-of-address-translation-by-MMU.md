@@ -43,7 +43,7 @@ The process physical memory management information includes the following:
 > + Pointer to physical memory segment map for **code** area (physical address)
 > + Map size for **code** area
 > + Pointer to physical memory segment map for **data** area (physical address)
-> + Map size for data area
+> + Map size for **data** area
 > + Virtual memory size of the process
 
 The above physical memory segment maps (for code or data) are used for address conversion.
