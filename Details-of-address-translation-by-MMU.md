@@ -86,9 +86,9 @@ This case is mainly used in the *data* area.
 
 The calculation method is the same whether the map size is 4Mi bytes or 4Ki bytes.
 
- 1. The process management information is accessed from the process ID, and if the virtual address MSB is "0", the code segment map pointer is referenced, and if it is "1", the data segment map pointer is referenced.
- 2. Gets the page map pointer stored in the high-order bit row of the map table pointed to by the segment map pointer.
- 3. Get the top address of the target physical memory table from the page map table.
- 4. Add the lower part (ie offset) of the virtual address to the obtained top address.
+1. The process management information is accessed from the process ID, and if the virtual address MSB is "0", the **code segment** map pointer is referenced, and if it is "1", the **data segment** map pointer is referenced.
+2. Get the page map pointer from the segment map. This offset is due to the upper part of the virtual address.
+3. Get the base address of the target physical memory from the page map table.  This offset is due to the middle part of the virtual address.
+4. Add the lower part (ie offset) of the virtual address to the obtained base address.
 
 This completes the physical address.
