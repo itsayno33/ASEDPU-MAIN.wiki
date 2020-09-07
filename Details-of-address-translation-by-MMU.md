@@ -58,7 +58,8 @@ The code area and the data area are distinguished by the MSB (most significant b
 
 ### Case where the physical memory map size is 4Mi bytes ###
 
-In the virtual address(32 bits),
+The upper 32bits of the virtual address is the process ID.   
+In the lower 32bits of virtual address,
 + MSB is "0".
 + The next 1bit is fixed to "0".
 + The following 4bits represent a offset on the memory segment map.
@@ -70,7 +71,8 @@ This case is mainly used in the *code* area.
 
 ### Case where the physical memory map size is 4Ki bytes ###
 
-In the virtual address(32 bits),
+The upper 32bits of the virtual address is the process ID.   
+In the lower 32bits of virtual address,
 + MSB is "1".
 + The next 1bit is fixed to "0".
 + The following 9bits represent a offset on the memory segment map.
