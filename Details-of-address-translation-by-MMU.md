@@ -58,14 +58,24 @@ The code area and the data area are distinguished by the MSB (most significant b
 
 ### Case where the physical memory map size is 4Mi bytes ###
 
-In the virtual address, MSB is "0" and the upper 5 bits represent a line on the memory segment map, the next 5 bits represent a line on the memory page map, and the remaining 22 bits represent an offset on the map.
+In the virtual address(32 bits),
++ MSB is "0".
++ The next 1bit is fixed to "0".
++ The following 4bits represent a offset on the memory segment map.
++ The next 4bits represent a offset on the memory page map.
++ The remaining 22bits represent an offset on the physical address.
 
 This case is mainly used in the *code* area.
 
 
 ### Case where the physical memory map size is 4Ki bytes ###
 
-In the virtual address, MSB is "1" and the upper 9 bits represent a line on the memory segment map, the next 10 bits represent a line on the memory page map, and the remaining 12 bits represent an offset on the map.
+In the virtual address(32 bits),
++ MSB is "1".
++ The next 1bit is fixed to "0".
++ The following 9bits represent a offset on the memory segment map.
++ The next 9bits represent a offset on the memory page map.
++ The remaining 12bits represent an offset on the physical address.
 
 This case is mainly used in the *data* area.
 
