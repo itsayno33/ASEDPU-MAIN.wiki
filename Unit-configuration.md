@@ -6,7 +6,7 @@ The following constituent units are included.
 
 + Instruction pipeline
 + Instruction decoder
-+ Register group
++ [Register groups]
 + IAU (Integer Arithmetic Unit)
 + ILU (Integer Logical Unit)
 + ICU (Integer Comparison Unit)
@@ -22,6 +22,6 @@ The following constituent units are included.
 + L1U (1st Cache Unit)
 + And so on
 
-
+[Register groups]: https://github.com/itsayno33/ASEDPU-MAIN/wiki/list-of-the-register_s-groups
 [MMU]: https://github.com/itsayno33/ASEDPU-MAIN/wiki/MMU-Overview "Link of MMU Overview"
 
