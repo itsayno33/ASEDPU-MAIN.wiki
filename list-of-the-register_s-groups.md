@@ -28,7 +28,9 @@
             + Carry flag (1 bit)
                 + "0" → No overflow in calculation result.
                 + "1" → Calculation result overflows.
- 
+            + Truth Flag (1 bit)
+                + "0" → False with the previous authenticity test instruction.
+                + "1" → True with the last authenticity test instruction with the previous authenticity test instruction.
         + Comparison flag (2 bits)
             + "00" → The values are equal.
             + "01" → The Source side is large.
