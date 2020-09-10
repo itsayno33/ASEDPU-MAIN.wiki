@@ -24,6 +24,7 @@
             + Zero-flag (2 bits)
                 + "00" → Case where the contents are zero due to register value check, memory value check, calculation result, etc.
                 + "01" → As a result of the above, all bits are "1".
+                + reserved
                 + "11" → In cases other than the above.
             + Carry flag (1 bit)
                 + "0" → No overflow in calculation result.
@@ -31,8 +32,13 @@
             + Truth Flag (1 bit)
                 + "0" → False with the previous authenticity test instruction.
                 + "1" → True with the last authenticity test instruction with the previous authenticity test instruction.
-        + Comparison flag (2 bits)
-            + "00" → The values are equal.
-            + "01" → The Source side is large.
-            + "10" → The Destination side is large.
-            + "11" → Incomputable or indeterminate (throw exception)
+        + Comparison flag (3 bits)
+            + "000" → The values are equal.
+            + "001" → The values are't
+equal.
+            + "010" → The Source side is large.
+            + "011" → The Destination side is equal or large.
+            + "100" → The Destination side is large.
+            + "101" → The Source side is equal or large.
+            + "110" → reserved. (by default, Incomputable or indeterminate)
+            + "111" → Incomputable or indeterminate.
